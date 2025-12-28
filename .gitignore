@@ -1,0 +1,6 @@
+/.vs/
+/build/
+**/bin/
+**/obj/
+dump-oldmod*.txt
+dump-oldmod*.ps1
